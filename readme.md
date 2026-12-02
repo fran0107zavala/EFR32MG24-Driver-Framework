@@ -4,6 +4,8 @@ Layered driver framework for the **Silicon Labs EFR32MG24** microcontroller, run
 
 The example application is a **UART command terminal** that controls an LED, a PWM output and an ADXL345 accelerometer, and stores its settings in non-volatile memory.
 
+The layer structure is inspired by AUTOSAR Classic (MCAL, ECU Abstraction, Services, Application). It is not an AUTOSAR-compliant implementation: there is no RTE, and the APIs do not follow the AUTOSAR BSW specifications.
+
 ## Architecture
 
 ```
