@@ -1,0 +1,20 @@
+# Minimal Doxyfile - EFR32MG24 Driver Framework
+# Usage:  doxygen Doxyfile   (generates docs/html/index.html)
+PROJECT_NAME           = "EFR32MG24 Driver Framework"
+PROJECT_BRIEF          = "Layered driver framework (MCAL / ECU / Service / OS / App) for the EFR32MG24 with FreeRTOS"
+OUTPUT_DIRECTORY       = docs
+OUTPUT_LANGUAGE        = English
+INPUT                  = App ECU_Abstraction MCAL Memory OS Service
+FILE_PATTERNS          = *.c *.h
+RECURSIVE              = YES
+EXTRACT_ALL            = YES
+EXTRACT_STATIC         = YES
+OPTIMIZE_OUTPUT_FOR_C  = YES
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+SOURCE_BROWSER         = YES
+HAVE_DOT               = YES
+CALL_GRAPH             = NO
+INCLUDE_GRAPH          = YES
+INCLUDED_BY_GRAPH      = YES
+WARN_IF_UNDOCUMENTED   = YES
